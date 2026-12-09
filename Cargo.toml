@@ -1,0 +1,12 @@
+# Self-paced exercise crate. The tests in `tests/` are visible on purpose:
+# run `cargo test` to see them fail, then edit `src/lib.rs` until they pass.
+
+[package]
+name = "rust_homework"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+
+[lib]
+path = "src/lib.rs"
