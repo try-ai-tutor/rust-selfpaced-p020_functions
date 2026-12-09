@@ -1,24 +1,25 @@
 # p020_functions — declaring functions, typed params, and return types<br>함수 선언, 타입이 지정된 매개변수, 그리고 반환 타입
 
-A self-paced Rust exercise: no deadline, no grade, and nobody collecting your work. Make your own copy of this repository, write a little Rust, push it, and GitHub runs the tests for you. The tests are visible on purpose: they are the specification.
+A self-paced Rust exercise. Make your own copy, write the code, push, and
+GitHub checks it for you. No sign-up and no class roster needed.
 
-혼자서 하는 Rust 연습 문제입니다. 기한도, 성적도, 제출을 받는 사람도 없습니다. 이 저장소를 여러분의 계정으로 복사해 Rust 코드를 조금 작성하고 푸시하면, GitHub이 테스트를 대신 실행해 줍니다. 테스트는 일부러 공개해 두었으며, 테스트가 곧 문제의 명세입니다.
+스스로 진도를 정해 푸는 Rust 연습 문제입니다. 자신의 사본을 만들고, 코드를
+작성하고, 푸시하면 GitHub이 자동으로 확인해 줍니다. 가입이나 수강 명단은
+필요 없습니다.
 
 ## Start<br>시작하기
 
-1. Click **Use this template** at the top right, then **Create a new repository**. Public or private is your choice.
-2. Edit `src/lib.rs`, in the browser (pencil icon) or on your own computer.
-3. Check your work on your computer with `cargo test`, or commit it and let GitHub run the tests: open the **Actions** tab, then the newest run.
+1. Click **Use this template** → **Create a new repository**. Make it
+   **Public** (in a public repository the checks cost you nothing).
+2. Edit `src/lib.rs` in the browser (pencil icon), or clone your new repository to your
+   computer, or open it in a Codespace.
 
 <br>
 
-1. 오른쪽 위의 **Use this template**을 누른 뒤 **Create a new repository**를 선택합니다. 공개/비공개는 직접 고르세요.
-2. `src/lib.rs`를 편집합니다. 웹 화면의 연필 아이콘을 쓰거나 여러분의 컴퓨터에서 편집하면 됩니다.
-3. 컴퓨터에서 `cargo test`로 확인하거나, 커밋해서 GitHub이 테스트를 실행하게 하세요. **Actions** 탭에서 가장 최근 실행(run)을 열면 결과를 볼 수 있습니다.
-
-The first run is red: both functions start as `todo!()`, so all 4 tests fail (0/4). That red is the starting point; your goal is to turn it green.
-
-처음에는 두 함수가 모두 `todo!()`이므로 테스트 4개가 모두 실패(0/4)하여 빨간색으로 나옵니다. 이것이 출발점이며, 이 빨간색을 초록색으로 바꾸는 것이 목표입니다.
+1. **Use this template** → **Create a new repository**를 누르세요.
+   **Public**으로 만드세요 (공개 저장소에서는 자동 확인에 비용이 들지 않습니다).
+2. 웹 화면에서 `src/lib.rs`를 편집하거나(연필 아이콘), 새 저장소를 컴퓨터로 clone하거나,
+   Codespace에서 여세요.
 
 ## The task<br>과제
 
@@ -42,10 +43,11 @@ pub fn sale_price(price: i64) -> i64 {
    get **10** Rustbucks off, if it is odd you get **3** Rustbucks off. Decide
    even-vs-odd by **calling `is_even`** rather than recomputing `% 2`.
 
-   `is_even`을 구현하세요. `num`이 짝수이면 `true`를, 그렇지 않으면 `false`를
-   반환합니다 (힌트: `num % 2 == 0`).
+<br>
 
-   `sale_price`를 구현하세요. 이 가게는 할인 중입니다. 가격이 짝수이면 **10**
+1. `is_even`을 구현하세요. `num`이 짝수이면 `true`를, 그렇지 않으면 `false`를
+   반환합니다 (힌트: `num % 2 == 0`).
+2. `sale_price`를 구현하세요. 이 가게는 할인 중입니다. 가격이 짝수이면 **10**
    Rustbucks를 깎아 주고, 홀수이면 **3** Rustbucks를 깎아 줍니다. 짝수인지
    홀수인지는 `% 2`를 다시 계산하지 말고 **`is_even`을 호출**해서 판단하세요.
 
@@ -54,6 +56,42 @@ pub fn sale_price(price: i64) -> i64 {
 - `sale_price(24) == 14`
 - `sale_price(51) == 48`
 - `sale_price(0) == -10`
+
+## Check your work<br>확인하기
+
+On your computer, run (this needs Rust: <https://rustup.rs>):
+
+컴퓨터에서 다음을 실행하세요 (Rust가 필요합니다: <https://rustup.rs>).
+
+```bash
+cargo test
+```
+
+The tests are in `tests/test_functions.rs`. They are the **same tests** GitHub
+runs, so you can read them to see exactly what is expected. Please don't edit
+them — change `src/lib.rs` until they pass.
+
+테스트는 `tests/test_functions.rs`에 있습니다. GitHub이 실행하는 것과 **같은
+테스트**이므로, 무엇을 기대하는지 직접 읽어 볼 수 있습니다. 테스트는 고치지
+말고, 통과할 때까지 `src/lib.rs`를 고치세요.
+
+## Push and see your score<br>푸시하고 점수 확인하기
+
+Commit and push. Then open the **Actions** tab, click the newest run, and read
+the **Summary**: it shows your score (for example `3/4`) and which tests still
+fail. If the code does not compile, the Summary shows the first compiler error.
+No Rust on your computer? Skip the step above: push, and read the result on GitHub.
+
+커밋하고 푸시하세요. **Actions** 탭에서 가장 최근 실행(run)을 누르고
+**Summary**를 보세요. 점수(예: `3/4`)와 아직 통과하지 못한 테스트가 나옵니다.
+코드가 컴파일되지 않으면 첫 번째 컴파일 오류가 나옵니다.
+컴퓨터에 Rust가 없으면 위 단계는 건너뛰고, 푸시한 뒤 GitHub에서 결과를 확인하세요.
+
+If a run shows **0/4** with a red ✗, that is expected while the functions still
+say `todo!()`. The mark turns green ✓ at **4/4**.
+
+실행 결과가 빨간 ✗와 함께 **0/4**로 나오면, 함수가 아직 `todo!()`인 동안에는
+정상입니다. **4/4**가 되면 초록 ✓로 바뀝니다.
 
 ## Credit<br>출처
 

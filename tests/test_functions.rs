@@ -1,4 +1,4 @@
-//! Tests for p020_functions. They are visible on purpose: they are the specification.
+//! Tests for p020_functions. They are visible on purpose, and `cargo test` runs exactly what GitHub runs.
 //!
 //! Adapted from rust-lang/rustlings chapter `02_functions` (MIT). The upstream
 //! exercises drill four ideas: declaring a function, giving an argument a type,

@@ -1,11 +1,12 @@
-# Self-paced exercise crate. The tests in `tests/` are visible on purpose:
-# run `cargo test` to see them fail, then edit `src/lib.rs` until they pass.
+# Self-paced Rust exercise p020_functions.
+# `cargo test` runs the same tests that GitHub Actions runs on every push.
 
 [package]
 name = "rust_homework"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
+license-file = "LICENSE"
 publish = false
 
 [lib]

@@ -35,4 +35,4 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ---
 
 This template adapts exercise content from rustlings (rust-lang/rustlings),
-licensed under the MIT License. See `tests/` for per-exercise attribution.
+licensed under the MIT License. See `tests/test_functions.rs` for attribution.
